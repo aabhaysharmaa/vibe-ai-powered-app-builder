@@ -1,8 +1,8 @@
 # Vibe – AI-Powered Full-Stack App Builder
 
-**Vibe** is an AI-powered platform that allows developers to **generate full-stack applications from simple prompts**. Using programmable AI agents and a modern toolchain, it automates project creation, development workflows, and deployment in a **secure cloud environment**.
+**Vibe** is an innovative platform designed to help developers quickly build full-stack applications by turning simple prompts into complete projects. Leveraging programmable AI agents and a modern technology stack, Vibe streamlines project setup, coding workflows, and secure deployment.
 
-This project demonstrates **real-world use of Next.js, React, tRPC, and AI integrations**, making it perfect for learning, prototyping, or showcasing AI-driven development capabilities.
+This project showcases hands-on use of **Next.js, React, tRPC, and AI-driven development**, making it ideal for learning, prototyping, or demonstrating modern AI-assisted full-stack development techniques.
 
 ---
 
